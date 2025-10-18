@@ -1,0 +1,92 @@
+.djs-shape.highlight-shape .djs-visual > :nth-child(1) {
+  stroke: orange !important;
+  stroke-width: 4px !important;
+}
+
+.suggestion-highlight {
+  stroke: #f39c12;
+  stroke-width: 3px;
+  stroke-dasharray: 4 2;
+}
+
+
+.ai-query-panel {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 180px;
+  background-color: #fff;
+  border-top: 2px solid #f39c12;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  z-index: 1000;
+}
+.ai-query-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+.ai-input {
+  margin-top: auto;
+  display: flex;
+}
+.ai-input input {
+  flex: 1;
+  padding: 4px;
+}
+.ai-input button {
+  margin-left: 6px;
+}
+
+
+.ai-toggle-button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 6px 8px;
+  font-weight: bold;
+  font-size: 13px;
+  color: var(--color-text-light, #666);
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ai-toggle-button:hover {
+  color: var(--color-primary, #3a8ee6);
+  background-color: var(--color-light, #e8f0fe);
+  border-radius: 3px;
+}
+
+.ai-toggle-button.btn--active {
+  color: var(--color-primary, #3a8ee6);
+}
+
+
+
+.btn {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 5px 8px;
+  font-weight: bold;
+  font-size: 13px;
+  color: #666;
+  transition: color 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn:hover {
+  color: #3a8ee6;
+  background-color: #e8f0fe;
+  border-radius: 3px;
+}
+
+.btn--active {
+  color: #3a8ee6;
+}
